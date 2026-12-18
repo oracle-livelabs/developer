@@ -6,3 +6,26 @@
 # Python cache artifacts
 __pycache__/
 *.py[cod]
+
+# macOS metadata
+.AppleDouble
+.LSOverride
+._*
+
+# Local secrets and environment settings
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Editor files and temporary files
+*.swp
+*.swo
+*~
+
+# Logs and generated development artifacts
+*.log
+.venv/
+venv/
+node_modules/
+.terraform/
